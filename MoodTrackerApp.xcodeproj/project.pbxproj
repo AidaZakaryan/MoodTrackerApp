@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8A7DCB262ED625380003676B /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8A7DCB252ED625380003676B /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		8ACA9B562ED4D56E00964606 /* MoodTrackerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoodTrackerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8A7DCB262ED625380003676B /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = MoodTrackerApp;
 			packageProductDependencies = (
+				8A7DCB252ED625380003676B /* SnapKit */,
 			);
 			productName = MoodTrackerApp;
 			productReference = 8ACA9B562ED4D56E00964606 /* MoodTrackerApp.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 8ACA9B4D2ED4D56E00964606;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8A7DCB242ED625380003676B /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8ACA9B572ED4D56E00964606 /* Products */;
 			projectDirPath = "";
@@ -331,6 +340,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8A7DCB242ED625380003676B /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8A7DCB252ED625380003676B /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8A7DCB242ED625380003676B /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8ACA9B4E2ED4D56E00964606 /* Project object */;
 }
