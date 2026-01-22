@@ -9,16 +9,43 @@ import Foundation
 import UIKit
 
 extension UIFont {
-    
-    static func proTextRegular(size: CGFloat) -> UIFont {
-        guard let font = UIFont(name: "SFProText-Regular", size: size) else {
+    static func nunitoSemiBold(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "Nunito-SemiBold", size: size) else {
             return UIFont.systemFont(ofSize: size)
         }
         return font
     }
     
-    static func proTextBold(size: CGFloat) -> UIFont {
-        guard let font = UIFont(name: "SF-Pro-Text-Bold", size: size) else {
+    static func nunitoRegular(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "Nunito-Regular", size: size) else {
+            return UIFont.systemFont(ofSize: size)
+        }
+        return font
+    }
+    
+    static func openSansRegular(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "SOpenSans-Regular", size: size) else {
+            return UIFont.systemFont(ofSize: size)
+        }
+        return font
+    }
+    
+    static func openSansBold(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "OpenSans-Bold", size: size) else {
+            return UIFont.systemFont(ofSize: size)
+        }
+        return font
+    }
+    
+    static func openSansItalic(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "OpenSans-Italic", size: size) else {
+            return UIFont.systemFont(ofSize: size)
+        }
+        return font
+    }
+    
+    static func openSansLightItalic(size: CGFloat) -> UIFont {
+        guard let font = UIFont(name: "OpenSans-LightItalic", size: size) else {
             return UIFont.systemFont(ofSize: size)
         }
         return font

@@ -18,8 +18,9 @@ class MoodCardView: UIView {
     
     lazy var moodNameLabel: UILabel = {
         let label = UILabel()
-        label.font = UIFont.proTextBold(size: 18)
+        label.font = UIFont.openSansBold(size: 18)
         label.textAlignment = .center
+        label.textColor = UIColor.lightBlack
         label.textColor = UIColor.moodNameBlack
         return label
     }()
@@ -49,14 +50,14 @@ class MoodCardView: UIView {
         self.layer.shadowRadius = 2
         
         emojiIconView.snp.makeConstraints {
-            $0.top.equalToSuperview().offset(30)
+            $0.top.equalToSuperview().offset(25)
             $0.centerX.equalToSuperview()
-            $0.width.equalTo(45)
-            $0.height.equalTo(45)
+            $0.width.equalTo(43)
+            $0.height.equalTo(43)
         }
         
         moodNameLabel.snp.makeConstraints {
-            $0.bottom.equalToSuperview().offset(-30)
+            $0.top.equalTo(emojiIconView.snp.bottom).offset(18)
             $0.width.equalToSuperview()
         }
     }
